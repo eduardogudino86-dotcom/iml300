@@ -1,0 +1,740 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Human Is Illegal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <!-- Opening Screen -->
+
+<div id="intro-screen">
+    <h1>IMMIGRANTS ARE AMERICA</h1>
+</div>
+
+    <!-- Navigation Sidebar -->
+
+    <nav id="sidebar">
+
+        <button id="close-menu">✕</button>
+
+        <a href="#" onclick="showPage('home')">Home</a>
+        <a href="#" onclick="showPage('stories')">Their Stories</a>
+        <a href="#" onclick="showPage('resources')">Resources</a>
+        <a href="#" onclick="showPage('about')">About</a>
+
+    </nav>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <button id="menu-button">
+            <img src="images/abolish.jpg" alt="Abolish ICE">
+        </button>
+
+    </header>
+
+
+    <!-- Homepage -->
+
+    <section id="home" class="page">
+
+        <h1>NO HUMAN IS ILLEGAL.</h1>
+
+        <h2>Behind every immigration case is a human life</h2>
+
+        <p>
+            Immigration enforcement is often talked about through policies,
+            statistics, and political debates. But behind every case
+            are real people and families.
+        </p>
+
+        <p>
+            This project shares the stories of four individuals whose
+            lives were affected by immigration enforcement. Through
+            their experiences, it explores the human impact of detention,
+            deportation, and the separation of families.
+        </p>
+
+        <button onclick="showPage('stories')">
+             Their Stories 
+        </button>
+
+    </section>
+
+
+
+    <!-- Stories Gallery -->
+
+    <section id="stories" class="page">
+
+        <h1>Their Stories</h1>
+
+        <p>
+            Every person has a story beyond their immigration status.
+            Click over a photo to learn more about each person.
+        </p>
+
+        <div class="story-gallery">
+
+            <div class="person" onclick="showStory('johan')">
+<img src="images/johan.jpg" class="johan-photo" alt="Johan">
+                <h2>Johan Sebastián Durán Guerrero</h2>
+                <p>Biddeford, Maine</p>
+            </div>
+
+            <div class="person" onclick="showStory('liam')">
+<img src="images/liam.jpg" class="liam-photo" alt="Liam">
+                <h2>Liam Conejo Ramos</h2>
+                <p>Columbia Heights, Minnesota</p>
+            </div>
+
+            <div class="person" onclick="showStory('lorenzo')">
+<img src="images/lorenzo.jpg" class="lorenzo-photo" alt="Lorenzo">
+                <h2>Lorenzo Salgado Araujo</h2>
+                <p>Houston, Texas</p>
+            </div>
+
+            <div class="person" onclick="showStory('brian')">
+               <img src="images/brian.jpg" class="brian-photo" alt="Brian">
+                <h2>Brian José Morales García</h2>
+                <p>Austin, Texas</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- johan's story -->
+
+    <section id="johan" class="page story-page">
+
+        <button onclick="showPage('stories')">← Back to Stories</button>
+
+        <h1>Johan Sebastián Durán Guerrero</h1>
+
+        <p>25 years old - Colombian immigrant - Biddeford, Maine</p>
+
+        <img src="images/johan.jpg" alt="Johan Sebastián Durán Guerrero">
+        <img src="images/family.jpg" alt="Johan Sebastián Durán Guerrero with his wife and daughter" class="family-photo">
+
+        <p class="photo-caption">Johan with his wife and daughter.</p>
+
+        <div class="story-content">
+
+            <details>
+                <summary>Who He Was</summary>
+
+                <p>
+                    Johan Sebastián Durán Guerrero was a 25-year-old
+                    Colombian immigrant, husband, and father of a
+                    three-year-old daughter. He lived in Biddeford,
+                    Maine, and was given permission
+                    to work in the United States.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>What Happened</summary>
+
+                <p>
+                    On July 13, 2026, Durán Guerrero was shot and killed
+                    by an ICE officer during an immigration operation
+                    in Biddeford.
+                </p>
+
+                <p>
+                    Federal officials confirmed that he was not the
+                    target of the operation. The circumstances
+                    surrounding the shooting have been disputed, with
+                    federal people and witnesses providing different
+                    accounts of what happened.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>Why His Story Matters</summary>
+
+                <p>
+                    Johan's death left behind his young daughter and
+                    other family members. His case raises questions
+                    about the use of force during immigration
+                    enforcement and the impact these operations can
+                    have on people who are not even the intended targets.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>Sources</summary>
+
+                <ul>
+                    <li>
+                        <a href="https://www.pbs.org/newshour/nation/ap-report-ice-officer-in-maine-shooting-has-history-of-violent-behavior-family-and-records-say" target="_blank">
+                            PBS NewsHour / Associated Press
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.facebook.com/cnn/videos/witness-daniel-boucher-told-the-associated-press-he-witnessed-the-moment-federal/2398447360648754/" target="_blank">
+                            CNN / Associated Press Witness Video
+                        </a>
+                    </li>
+                </ul>
+
+            </details>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- LIAM STORY -->
+
+    <section id="liam" class="page story-page">
+
+        <button onclick="showPage('stories')">← Back to Stories</button>
+
+        <h1>Liam Conejo Ramos</h1>
+
+        <p>5 years old - Ecuadorian - Columbia Heights, Minnesota</p>
+
+        <img src="images/liam.jpg" alt="Liam Conejo Ramos">
+
+        <div class="story-content">
+
+            <details>
+                <summary>Who He IS</summary>
+
+                <p>
+                    Liam Conejo Ramos is a five-year-old boy from
+                    Ecuador who lives with his father, Adrian Conejo
+                    Arias, in Columbia Heights, Minnesota.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>What Happened</summary>
+
+                <p>
+                    On January 20, 2026, Liam and his father were
+                    detained by ICE during an operation in their
+                    neighborhood.
+                </p>
+
+                <p>
+                    Their detention attracted national attention.
+                    Officials and school representatives gave
+                    different accounts of the circumstances
+                    surrounding the detention.
+                </p>
+
+                <p>
+                    Liam and his father were transferred to the
+                    Dilley Immigration Processing Center in Texas.
+                    A federal judge later ordered their release,
+                    and they returned to Minnesota on February 1, 2026.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>Why His Story Matters</summary>
+
+                <p>
+                    Liam's case brought attention to how immigration
+                    enforcement can affect children and families.
+                    His detention raised questions about the treatment
+                    of children during immigration operations and
+                    the impact of separating families from their
+                    communities.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>Sources</summary>
+
+                <ul>
+                    <li>
+                        <a href="https://www.pbs.org/newshour/nation/judge-orders-release-of-5-year-old-liam-conejo-ramos-and-his-father-from-ice-detention" target="_blank">
+                            PBS NewsHour
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.nytimes.com/2026/01/31/us/politics/liam-ramos-ice-release.html" target="_blank">
+                            The New York Times
+                        </a>
+                    </li>
+                </ul>
+
+            </details>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- LORENZO STORY -->
+
+    <section id="lorenzo" class="page story-page">
+
+        <button onclick="showPage('stories')">← Back to Stories</button>
+
+        <h1>Lorenzo Salgado Araujo</h1>
+
+        <p>52 years old - Mexican immigrant - Houston, Texas</p>
+
+        <img src="images/lorenzo.jpg" alt="Lorenzo Salgado Araujo">
+        <img src="images/family2.jpg" alt="Lorenzo Salgado Araujo with his family" class="family-photo">
+
+<p class="photo-caption">Lorenzo with his family.</p>
+
+        <div class="story-content">
+
+            <details>
+                <summary>Who He Was</summary>
+
+                <p>
+                    Lorenzo Salgado Araujo was a 52-year-old Mexican
+                    immigrant who had lived in the United States
+                    for about 35 years. He worked in construction,
+                    ran a small business, and raised three sons
+                    with his wife in the Houston area.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>What Happened</summary>
+
+                <p>
+                    On July 7, 2026, Salgado Araujo was fatally shot
+                    by an ICE officer during through an open window at a traffic stop on
+                    Canal Street in Houston.
+                </p>
+
+                <p>
+                    He was traveling in a van with members of his
+                    construction crew on their way to a job site.
+                    Federal officials said the officer acted in
+                    self-defense. However, his family, witnesses,
+                    and local officials disputed that claim.
+                </p>
+
+                <p>
+                    The FBI and the Department of Homeland Security's
+                    Office of the Inspector General opened investigations
+                    into the incident. There have been no updates.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>Why His Story Matters</summary>
+
+                <p>
+                    Lorenzo's death affected a family and community
+                    that had built their lives around his work.
+                    His case raised questions about transparency,
+                    accountability, and the use of force during
+                    immigration enforcement.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>Sources</summary>
+
+                <ul>
+                    <li>
+                        <a href="https://www.pbs.org/newshour/politics/what-to-know-about-the-fatal-shooting-of-lorenzo-salgado-araujo-by-ice" target="_blank">
+                            PBS NewsHour
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.texastribune.org/2026/09/28/houston-ice-lorenzo-salgado-araujo-shooter-identified/" target="_blank">
+                            The Texas Tribune
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.newyorker.com/news/the-lede/who-killed-lorenzo-salgado-araujo" target="_blank">
+                            The New Yorker
+                        </a>
+                    </li>
+                </ul>
+
+            </details>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- BRIAN STORY -->
+
+    <section id="brian" class="page story-page">
+
+        <button onclick="showPage('stories')">← Back to Stories</button>
+
+        <h1>Brian José Morales García</h1>
+
+        <p>25 years old - U.S. and Mexican citizen - Austin, Texas</p>
+
+        <img src="images/brian.jpg" alt="Brian José Morales García">
+
+        <div class="story-content">
+
+            <details>
+                <summary>Who He Is</summary>
+
+                <p>
+                    Brian José Morales García is a 25-year-old dual
+                    U.S. and Mexican citizen. He was born in Denver,
+                    Colorado, grew up in Mexico, and later moved to
+                    Austin, Texas, where he worked as an air-conditioning
+                    installation technician.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>What Happened</summary>
+
+                <p>
+                    On April 2026, Morales García was detained after
+                    a traffic stop near Fredericksburg, Texas. He told
+                    authorities that he was born in the United States, but did not have his physical identification card on him when he was stopped.
+                    He was still transferred to immigration custody
+                    and deported to Mexico.
+                </p>
+
+                <p>
+                    After his legal team gathered documents confirming
+                    his citizenship, he was allowed to return to the
+                    United States on August 30, 2026.
+                </p>
+
+                <p>
+                    In November 2026, federal attorneys confirmed
+                    his U.S. citizenship in court filings while
+                    requesting that his civil rights lawsuit be dismissed.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>Why His Story Matters</summary>
+
+                <p>
+                    Brian's case shows how immigration enforcement
+                    can affect even people who are U.S. citizens.
+                    His deportation separated him from his life
+                    in Texas and raised questions about racial profiling and how citizenship
+                    claims are handled by authorities.
+                </p>
+            </details>
+
+
+            <details>
+                <summary>Sources</summary>
+
+                <ul>
+                    <li>
+                        <a href="https://thehill.com/regulation/court-battles/6238282-us-citizen-mexico-deported-lawsuit/" target="_blank">
+                            The Hill
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.statesman.com/news/article/austin-man-deported-mexico-us-citizen-lawsuit-22543114.php" target="_blank">
+                            Austin American-Statesman
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.texastribune.org/2026/04/23/texas-united-states-citizen-deported-ice-detention-brian-morales/" target="_blank">
+                            The Texas Tribune
+                        </a>
+                    </li>
+                </ul>
+
+            </details>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- RESOURCES PAGE -->
+
+    <section id="resources" class="page">
+
+        <h1>Resources & Support</h1>
+
+        <p>
+            Immigration enforcement affects individuals, families,
+            and entire communities. These organizations provide
+            information, legal support, and resources for people
+            navigating the immigration system.
+        </p>
+
+
+       
+<h2>Legal Support</h2>
+
+<div class="resource">
+    <h3>American Civil Liberties Union (ACLU)</h3>
+    <p>
+        Works to protect civil liberties and constitutional
+        rights, including the rights of immigrants.
+    </p>
+    <a href="https://www.aclu.org/issues/immigrants-rights" target="_blank">
+        Visit ACLU
+    </a>
+</div>
+
+<div class="resource">
+    <h3>National Immigration Law Center (NILC)</h3>
+    <p>
+        Defends and advances the rights of low-income immigrants
+        and their families through legal support and advocacy.
+    </p>
+    <a href="https://www.nilc.org/" target="_blank">
+        Visit NILC
+    </a>
+</div>
+
+<div class="resource">
+    <h3>Immigrant Legal Resource Center (ILRC)</h3>
+    <p>
+        Provides educational materials and legal resources
+        related to immigration law and immigrant rights.
+    </p>
+    <a href="https://www.ilrc.org/" target="_blank">
+        Visit ILRC
+    </a>
+</div>
+
+<div class="resource">
+    <h3>RAICES</h3>
+    <p>
+        Provides legal services and support to immigrants,
+        refugees, and families.
+    </p>
+    <a href="https://www.raicestexas.org/" target="_blank">
+        Visit RAICES
+    </a>
+</div>
+
+
+            <div class="resource">
+                <h2>National Immigration Law Center (NILC)</h2>
+
+                <p>
+                    Provides information and works to defend and
+                    advance the rights of low-income immigrants
+                    and their families.
+                </p>
+
+                <a href="https://www.nilc.org/" target="_blank">
+                    Visit NILC
+                </a>
+            </div>
+
+
+            <div class="resource">
+                <h2>Immigrant Legal Resource Center (ILRC)</h2>
+
+                <p>
+                    Offers educational materials and legal resources
+                    related to immigration law and immigrant rights.
+                </p>
+
+                <a href="https://www.ilrc.org/" target="_blank">
+                    Visit ILRC
+                </a>
+            </div>
+
+
+            <div class="resource">
+                <h2>RAICES</h2>
+
+                <p>
+                    Provides legal services and support to immigrants,
+                    refugees, and families.
+                </p>
+
+                <a href="https://www.raicestexas.org/" target="_blank">
+                    Visit RAICES
+                </a>
+            </div>
+
+
+            <div class="resource">
+                
+<h2>Know Your Rights</h2>
+
+<div class="resource">
+    <h3>Immigration Enforcement: Know Your Rights</h3>
+    <p>
+        Learn about your rights when interacting with
+        immigration officers, including what to do if
+        officers approach you or come to your home.
+    </p>
+    <a href="https://www.nilc.org/resources/" target="_blank">
+        Read NILC Resources
+    </a>
+</div>
+
+<div class="resource">
+    <h3>ACLU: Immigrants' Rights</h3>
+    <p>
+        Find information about constitutional protections
+        and the rights of immigrants in the United States.
+    </p>
+    <a href="https://www.aclu.org/know-your-rights/immigrants-rights" target="_blank">
+        Explore ACLU Guides
+    </a>
+</div>
+
+<div class="resource">
+    <h3>Immigrant Legal Resource Center</h3>
+    <p>
+        Access educational guides and materials that help
+        immigrants and families understand their legal rights.
+    </p>
+    <a href="https://www.ilrc.org/community-resources" target="_blank">
+        Explore ILRC Resources
+        
+        
+        
+<h2>Get Involved</h2>
+
+<div class="resource">
+    <h3>United We Dream</h3>
+    <p>
+        A youth-led organization that organizes immigrant
+        communities and advocates for immigrant rights
+        and justice.
+    </p>
+    <a href="https://unitedwedream.org/" target="_blank">
+        Visit United We Dream
+    </a>
+</div>
+
+<div class="resource">
+    <h3>CHIRLA</h3>
+    <p>
+        The Coalition for Humane Immigrant Rights works
+        with immigrant communities in California through
+        education, advocacy, and organizing.
+    </p>
+    <a href="https://www.chirla.org/" target="_blank">
+        Visit CHIRLA
+    </a>
+</div>
+
+<div class="resource">
+    <h3>RAICES: Support Immigrant Communities</h3>
+    <p>
+        Learn more about supporting immigrant families
+        through legal services, community support, and
+        advocacy.
+    </p>
+    <a href="https://www.raicestexas.org/" target="_blank">
+        Visit RAICES
+    </a>
+</div>
+
+        
+        
+    </a>
+</div>
+  
+<p class="resource-note">
+    Everyone deserves access to information and support.
+    If you or someone you know needs help, reach out to
+    one of the organizations listed above. They can help
+    you find the right resources and next steps.
+</p>
+
+    </section>
+
+
+    <!-- ABOUT PAGE -->
+
+    <section id="about" class="page">
+
+        <h1>About </h1>
+
+        <p>
+            No Human Is Illegal is a remembrance and honoring website that highlights 
+            just a few of the thousands of lives impacted by ICE. 
+            I decided to create this website because I come from an immigrant family.
+            My parents and relatives immigrated from Mexico, 
+            and I'm proud to be a child of immigrants. This project is personal to me because I wanted to create a space where people could learn about these stories, find resources, and share information with others who may need guidance or support.
+        </p>
+
+        <p>
+            It was important for me to make this website because no person should have to lose their life, be wrongfully deported, or be separated from their family. Immigration is often discussed through politics and government policies, which can make it easy to overlook the real people affected. I wanted to bring attention back to the individuals, families, and communities behind these cases.
+        </p>
+
+        <p>
+           Immigrants are a part of what makes America what it is today. Many help keep communities running and put food on people's tables, yet their experiences are often overlooked. This is not something people should stay silent about or ignore just because they think it doesn't involve them.
+        </p>
+
+        <p>
+         My goal is to honor and remember those whose lives have been impacted, while creating a space where visitors can learn, find support, and recognize the humanity behind every story.
+        <p>
+
+
+        
+        
+    </section>
+
+<!-- Bottom Scrolling Bar -->
+
+<div class="ticker">
+    <div class="ticker-content">
+        <span>
+            ICE OUT ✳ PROTECT OUR IMMIGRANT NEIGHBORS ✳
+            NO HUMAN IS ILLEGAL ✳ FAMILIES BELONG TOGETHER ✳
+            IMMIGRANTS ARE AMERICA ✳ JUSTICE FOR IMMIGRANTS ✳
+            F*CK ICE ✳
+        </span>
+
+        <span aria-hidden="true">
+            ICE OUT ✳ PROTECT OUR IMMIGRANT NEIGHBORS ✳
+            NO HUMAN IS ILLEGAL ✳ FAMILIES BELONG TOGETHER ✳
+            IMMIGRANTS ARE AMERICA ✳ JUSTICE FOR IMMIGRANTS ✳
+            F*CK ICE ✳
+        </span>
+    </div>
+</div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
